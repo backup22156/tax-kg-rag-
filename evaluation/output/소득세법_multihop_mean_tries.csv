@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+소득세법,multihop,0.8427777777777777,0.759550491109304,0.7222222222222221,0.7999999999199997,0.801164134443541,0.761111111071111,0.7811376227573261

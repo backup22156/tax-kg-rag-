@@ -1,0 +1,3 @@
+law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall,0
+법인세법,hop_rag,0.6481429031351632,0.32970285632570506,0.7833333333333333,0.7999999999199997,0.4889228797304341,0.7916666666266665,0.6402947731785502,
+,,,,,,,,,"{'law_name': '전체 평균', 'version': 'hop_rag', 'faithfulness': 0.6481429031351632, 'answer_relevancy': 0.32970285632570506, 'context_recall': 0.7833333333333333, 'context_precision': 0.7999999999199997, 'generation': 0.4889228797304341, 'retrieval': 0.7916666666266665, 'overall': 0.6402947731785502}"

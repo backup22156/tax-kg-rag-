@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+부가가치세법,multihop,0.8494047619047619,0.723553149404313,0.9666666666666667,0.9999999998999997,0.7864789556545375,0.9833333332833332,0.8849061444689353

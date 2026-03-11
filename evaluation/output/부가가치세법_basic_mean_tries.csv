@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+부가가치세법,basic,0.8705266955266956,0.6843795800182764,1.0,0.8999999999099996,0.777453137772486,0.949999999955,0.863726568863743

@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+법인세법,basic,0.9199999999999999,0.359777894423362,1.0,0.7999999999199997,0.6398889472116811,0.8999999999599998,0.7699444735858404

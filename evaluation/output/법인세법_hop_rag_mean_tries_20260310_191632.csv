@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+법인세법,hop_rag,0.8331185391983353,0.2556939830932914,0.5944444444444444,0.6666666665999997,0.5444062611458135,0.6305555555222221,0.5874809083340178

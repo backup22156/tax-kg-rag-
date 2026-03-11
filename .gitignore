@@ -1,0 +1,23 @@
+# virtual environment
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# cache
+cache/
+*.pkl
+*.pickle
+
+# notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+data/*.xml

@@ -1,0 +1,2 @@
+﻿law_name,version,faithfulness,answer_relevancy,context_recall,context_precision,generation,retrieval,overall
+법인세법,multihop,0.8377910052910054,0.5171752542486587,1.0,0.7999999999199997,0.6774831297698322,0.8999999999599999,0.7887415648649161
